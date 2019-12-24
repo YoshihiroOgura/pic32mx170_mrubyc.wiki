@@ -1,4 +1,4 @@
-# RBoard whith PIC32 & mruby/c
+# RBoard with PIC32 & mruby/c
 ## はじめに
 Welcome to the world of mruby / c<br>
 RBoardはRubyをマイコンで使ってみたい！という人のための入門ボードです。<br>
