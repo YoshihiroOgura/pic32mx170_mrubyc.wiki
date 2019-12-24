@@ -7,4 +7,5 @@
   * [ピン配置等](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ピン配置等)
 * **RBoardにおける各クラス**
   * [各クラス](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス)
+    * [ADC](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#ADC)
 
