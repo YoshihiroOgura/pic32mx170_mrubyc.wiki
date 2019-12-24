@@ -12,10 +12,10 @@ microPython用のボードがpyboardだったので、rubyならrbboardかな？
 と思ったがbが二回続くと嫌なのでRBoardにした。
 
 ## もくじ
-* mruby/cIDEによるプログラム書き込み
+* プログラム書き込み
   - [mruby/c IDEインストール](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/mrubycIDEインストール)
   - [PG書き込み](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/PG書き込み)
-* ファームウェアアップデート手順
+* ファームウェアアップデート
   - [アップデート手順](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/アップデート手順)
 * ボードの電気的仕様
   - [ピン配置等](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ピン配置等)
