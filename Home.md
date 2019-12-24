@@ -1,6 +1,7 @@
-# はじめに
+# RBoard whith PIC32 & mruby/c
+## はじめに
 Welcome to the world of mruby / c
-# もくじ
+## もくじ
 * mruby/cIDEによるプログラム書き込み
   - [mruby/c IDEインストール]()
   - [PG書き込み]()
