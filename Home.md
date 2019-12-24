@@ -1,14 +1,14 @@
 # RBoard whith PIC32 & mruby/c
 ## はじめに
-Welcome to the world of mruby / c
-RBoardはRubyをマイコンで使ってみたい！という人のための入門ボードです。
-できる限り低レイヤー的実装をしており様々なセンサーに対応できます。
+Welcome to the world of mruby / c<br>
+RBoardはRubyをマイコンで使ってみたい！という人のための入門ボードです。<br>
+できる限り低レイヤー的実装をしており様々なセンサーに対応できます。<br>
 
-mruby/cを標準で搭載しているためMPLABX等専用IDEを使用する必要なくmruby/cIDEによる開発が可能です。
+mruby/cを標準で搭載しているためMPLABX等専用IDEを使用する必要なくmruby/cIDEによる開発が可能です。<br>
 
 
 ### どうでもいい名前の由来
-microPython用のボードがpyboardだったので、rubyならrbboardかな？
+microPython用のボードがpyboardだったので、rubyならrbboardかな？<br>
 と思ったがbが二回続くと嫌なのでRBoardにした。
 
 ## もくじ
