@@ -8,4 +8,9 @@
 * **RBoardにおける各クラス**
   * [各クラス](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス)
     * [ADC](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#ADC)
+    * [I2C](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#I2C)
+    * [PWM](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#PWM)
+    * [Timer](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#Timer)
+    * [UART](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#UART)
+    * [その他](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#その他)
 
