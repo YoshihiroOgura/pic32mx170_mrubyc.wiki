@@ -1,4 +1,4 @@
-# MCP9808
+# 温湿度センサ(MCP9808)
 https://www.switch-science.com/catalog/3986/
 
 ```MCP9808.rb
@@ -12,7 +12,7 @@ while true
 end
 ```
 
-# DRV8830
+# モータードライバ(DRV8830)
 https://www.switch-science.com/catalog/2510/
 
 ```DRV8830.rb
@@ -52,7 +52,7 @@ class Moter
 end
 ```
 
-# PCA9685
+# サーボモータードライバ(PCA9685)
 https://www.amazon.co.jp/dp/B01D1D0CX2
 
 ```PCA9685.rb
