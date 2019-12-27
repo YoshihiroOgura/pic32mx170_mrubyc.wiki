@@ -14,4 +14,8 @@
     * [UART](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#UART)
     * [その他](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#その他)
 * **サンプルPG**
-  * [サンプルPG](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/サンプルPG)
+  * [ADCサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ADCサンプル)
+  * [I2Cサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/I2Cサンプル)
+  * [PWMサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/PWMサンプル)
+  * [UARTサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/UARTサンプル)
+  * [その他サンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/その他サンプル)
