@@ -22,5 +22,12 @@ microPython用のボードがpyboardだったので、rubyならrbboardかな？
 * RBoardにおける各クラス
   - [各クラス](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス)
 
+## サンプルプログラム
+* [ADCサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ADCサンプル)
+* [I2Cサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/I2Cサンプル)
+* [PWMサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/PWMサンプル)
+* [UARTサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/UARTサンプル)
+* [その他サンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/その他サンプル)
+
 
 小倉氏 作・絵
