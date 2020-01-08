@@ -1,6 +1,8 @@
 # RBoard with PIC32 & mruby/c
 ## はじめに
-Welcome to the world of mruby / c<br>
+Welcome to the world of mruby/c<br>
+mruby/cはCRubyやmrubyと比べ非常にコンパクトなマイコン向け言語です。
+
 RBoardはRuby(mruby/c)をマイコンで使ってみたい！という人のための入門ボードです。<br>
 できる限り低レイヤー的実装をしており様々なセンサーに対応できます。<br>
 
