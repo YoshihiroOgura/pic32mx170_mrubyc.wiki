@@ -14,6 +14,7 @@
     * [PWM](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#PWM)
     * [Timer](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#Timer)
     * [UART](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#UART)
+    * [Math](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#Math)
     * [その他](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#その他)
 * **サンプルPG**
   * [ADCサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ADCサンプル)
