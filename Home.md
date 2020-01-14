@@ -10,6 +10,8 @@ mruby/cを標準で搭載しているためMPLABX等専用IDEを使用する必�
 
 また、GROVEポートを搭載しているためはんだ付け無しでも様々なセンサ・アクチュエータを使用できます。
 
+※マルチタスクは3ファイルまで
+
 ## もくじ
 * プログラム書き込み
   - [mruby/c IDEインストール](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/mrubycIDEインストール)
