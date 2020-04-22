@@ -13,3 +13,8 @@
 1. ボード上のリセットスイッチを押す。(表面実装の場合「RS」,DIPの場合は「SW1」)
 1. 「<font color="LightSeaGreen">The process "Write" exited normally.</font>」と表示されれば完了。<br>
 ![スクリーンショット (9).png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/195542/82d04005-70db-d4ad-c640-e3d7bd92665d.png)
+<br>
+<br>
+※プログラムの書き込みが実行されない場合、他でCOMポートを使用している。(ターミナルソフト等)<br>
+　または書き込み先のCOMポートが異なる場合がある(「Build and Deploy -> Writer」のportを変更)。<br>
+![image](https://user-images.githubusercontent.com/24926574/79931711-96e07d00-8486-11ea-8413-b82b60aeccbd.png)
