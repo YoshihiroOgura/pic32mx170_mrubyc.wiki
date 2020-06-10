@@ -1,7 +1,7 @@
 # サーミスタ温度センサ
 http://wiki.seeedstudio.com/Grove-Temperature_Sensor_V1.2/
 
-※Mathクラス現在実装されていない。
+※Mathクラスは現在実装されていない。
 
 ```adc.rb
 adc = ADC.new()
