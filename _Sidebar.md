@@ -10,6 +10,7 @@
   * [電源管理](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/電源管理)
 * **RBoardにおける各クラス**
   * [各クラス](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス)
+    * [Ruby](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#Ruby)
     * [ADC](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#ADC)
     * [I2C](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#I2C)
     * [PWM](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#PWM)
