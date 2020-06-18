@@ -7,7 +7,7 @@
   * [アップデート手順](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/アップデート手順)
 * **ボード仕様**
   * [ピン配置等](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ピン配置等)
-  * [電源管理](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/電源管理)
+  * [コンソール出力](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/コンソール出力)
 * **RBoardにおける各クラス**
   * [各クラス](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス)
     * [Ruby](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/各クラス#Ruby)
