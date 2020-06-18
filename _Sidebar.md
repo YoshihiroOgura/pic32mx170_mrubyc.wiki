@@ -5,7 +5,7 @@
   * [PG書き込み](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/PG書き込み)
 * **ファームウェアアップデート**
   * [アップデート手順](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/アップデート手順)
-* **ボードの電気的仕様**
+* **ボード仕様**
   * [ピン配置等](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ピン配置等)
   * [電源管理](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/電源管理)
 * **RBoardにおける各クラス**
