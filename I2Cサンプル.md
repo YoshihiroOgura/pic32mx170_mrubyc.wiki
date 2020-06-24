@@ -111,7 +111,8 @@ end
 # OLED
 https://www.switch-science.com/catalog/829/
 
-nameに入れた16文字を出力する。
+ASCIIコード<br>
+スペース(32)~Z(90)まで対応
 
 ```ascii.rb
 class OLED
