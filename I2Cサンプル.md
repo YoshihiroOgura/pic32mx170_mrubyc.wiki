@@ -221,5 +221,5 @@ oled.init()
 # oled.send(行,表示文字列16文字)
 oled.send(0,"LETS!GO!MRUBY/C!")
 oled.send(1,"================")
-oled.send(2,"ALL HAPPZ       ")
+oled.send(2,"ALL HAPPY       ")
 ```
