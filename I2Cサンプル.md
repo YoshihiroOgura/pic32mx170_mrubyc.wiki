@@ -205,10 +205,7 @@ class OLED
     $oled.write(0x3C,0x00,0xB0+i,0x21,0x00,0x7F)
     j = 0
     while(j<16)
-      b = name[j]
-      if b != 0
-        b = (b.ord) - 32
-      end
+      b = (name[j].ord) - 32
       $oled.write(0x3C,0x40,a[b][0],a[b][1],a[b][2],a[b][3],a[b][4],a[b][5],a[b][6],a[b][7])
       j = j+1
       sleep_ms(50)
