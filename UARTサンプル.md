@@ -23,7 +23,7 @@ end
 ```
 
 ## wifiやBluetoothを使用してIOTしたい
-今後検証予定<br>
+今後検証予定(下記モジュールであれば技適取得済み)<br>
 Wifi:
 https://www.switch-science.com/catalog/5795/<br>
 Bluetooth:
