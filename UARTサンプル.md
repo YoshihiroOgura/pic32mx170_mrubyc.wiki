@@ -21,3 +21,10 @@ while true
   sleep(5)
 end
 ```
+
+## wifiやBluetoothを使用してIOTしたい
+今後検証予定<br>
+Wifi:
+https://www.switch-science.com/catalog/5795/<br>
+Bluetooth:
+https://www.switch-science.com/catalog/5794/
