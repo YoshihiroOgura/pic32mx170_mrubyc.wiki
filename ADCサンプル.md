@@ -17,3 +17,23 @@ while true
   puts("ans:" + temp.to_s)
 end
 ```
+
+# ボリューム制御
+ボリュームを使用したLEDの明るさ制御<br>
+LED:https://www.switch-science.com/catalog/1251/<br>
+ボリューム：https://www.switch-science.com/catalog/805/<br>
+```main.rb
+adc = ADC.new()
+adc.ch(7)
+PWM.new()
+PWM.pin(16)
+PWM.start(2)
+PWM.cycle(0x95A,4)
+while true
+  adc.start
+  a = adc.read_v
+  adc.stop
+  a = (a*100/3.3).to_i
+  PWM.rate(a,2)
+end
+```
