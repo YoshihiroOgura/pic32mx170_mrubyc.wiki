@@ -14,6 +14,9 @@ mruby/cを標準で搭載しているためMPLABX等専用IDEを使用する必�
 　　→最新バージョンにて複数ファイル対応済み<br>
 ※最新バージョンではmruby/c2.0にも対応済み<br>
 
+各バージョンに関する情報はリリースページへ=><br>
+https://github.com/YoshihiroOgura/pic32mx170_mrubyc/releases
+
 ## もくじ
 * プログラム書き込み
   - [mruby/c IDEインストール](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/mrubycIDEインストール)
