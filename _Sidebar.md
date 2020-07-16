@@ -26,3 +26,4 @@
   * [UARTサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/UARTサンプル)
   * [その他サンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/その他サンプル)
 * **その他**
+  * [ターミナルソフトの設定(puts)](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/ターミナルソフトの設定(puts))
