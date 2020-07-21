@@ -2,8 +2,7 @@
 ## はじめに
 Welcome to the world of mruby/c<br>
 mruby/cはCRubyやmrubyと比べ非常にコンパクトなマイコン向け言語です。
-![mrubyc_logo_03](https://user-images.githubusercontent.com/24926574/88000493-bac06700-cb38-11ea-9b31-7888e2d41f86.png)
-
+![mrubyc_logo_840](https://user-images.githubusercontent.com/24926574/88000596-fd823f00-cb38-11ea-8870-a8c14a91f2fb.png)
 
 RBoardはRuby(mruby/c)をマイコンで使ってみたい！という人のための入門ボードです。<br>
 できる限り低レイヤー的実装をしており様々なセンサーに対応できます。<br>
