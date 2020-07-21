@@ -37,4 +37,5 @@ https://github.com/YoshihiroOgura/pic32mx170_mrubyc/releases
 * [その他サンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/その他サンプル)
 
 
-小倉氏 作・絵
+## その他
+ご質問等はIssuesにておねがいいたします。
