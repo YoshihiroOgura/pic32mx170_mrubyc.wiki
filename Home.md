@@ -1,3 +1,5 @@
+※このWikiは閉鎖される可能性があります。<br>
+　→移植予定先https://yoshihiroogura.github.io/RBoardDocument/HOME.html
 # RBoard with PIC32 & mruby/c
 ![mrubyc_logo_400](https://user-images.githubusercontent.com/24926574/88000650-24407580-cb39-11ea-9103-4f8c30e71b3f.png)
 ## はじめに
