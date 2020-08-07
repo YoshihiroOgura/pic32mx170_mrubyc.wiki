@@ -36,6 +36,10 @@ https://github.com/YoshihiroOgura/pic32mx170_mrubyc/releases
 * [UARTサンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/UARTサンプル)
 * [その他サンプル](https://github.com/YoshihiroOgura/pic32mx170_mrubyc/wiki/その他サンプル)
 
+# 回路図等基板データ
+**License**：CC-BY-NC-SA 3.0<br>
+https://easyeda.com/YoshihiroOgura/rboard
+
 
 ## その他
 ご質問等はIssuesにておねがいいたします。
